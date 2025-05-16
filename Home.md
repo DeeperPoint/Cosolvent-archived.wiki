@@ -1,4 +1,7 @@
 # Welcome to the Cosolvent wiki!
+## AI Design Studies
+
+
 ## Foundation Tasks
 ### Set and Maintain Site Standards
 * Ensure localization is enabled throughou
