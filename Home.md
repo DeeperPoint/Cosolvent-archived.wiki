@@ -1,5 +1,4 @@
 # Welcome to the Cosolvent wiki!
-# Phases
 ## Foundation Tasks
 ### Set Standards
 * Ensure localization is enabled throughou
