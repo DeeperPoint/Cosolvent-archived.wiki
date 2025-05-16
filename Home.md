@@ -1,24 +1,24 @@
 # Welcome to the Cosolvent wiki!
 ## Foundation Tasks
-### Set Standards
+### Set and Maintain Site Standards
 * Ensure localization is enabled throughou
 * Ensure translation (probably with LLM)
 * Ensure all web pages are as easily editable as possible
 * All AI functions should be able to redirect to a new LLM easily
 * other ???
-### Design Infrastructure and Scaffolding
+### Design Resilient Infrastructure and Scaffolding
 * Design for easy development deployment
 * Design for cheap, easy development hosting
-* Design for eventual scale up if it goes to production
-### Microservices Preferred
+* Design for eventual scale up if site goes to production
+### Microservices
 * Build as much as possible using microservices (ideally all)
-* Standardize allocation of languages to maximize developer flexibility (e.g., all front end same)
+* Standardize allocation of languages to maximize developer flexibility (e.g., all front end in Node.js, all back end in Python)
+### Organization
+* Tasks are defined and assigned to named developers
+* Organization directory has usable contact info
 ### Project Planning
 * Design and document inital 2 or 3 sprints
 * Every sprint and major task has defined deliverables and test criteria
-### Organization
-* Tasks are defined and assigned to named developers
-* Organization directory with contact info
 
 
 
