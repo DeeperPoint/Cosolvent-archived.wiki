@@ -25,6 +25,8 @@
 ### Initial Design Ideas
 
 [[Initial Design Concepts|Initial Design Concepts]]
+[[Metadata Self‐discovery|Metadata Self‐discovery]]
+
 
 
 
