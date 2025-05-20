@@ -14,6 +14,9 @@
 
 [[User Profile Approval Process|User Profile Construction and Approval Process]]
 
+[[Build Critical Admin Functions Early|Build Critical Admin Functions Early]]
+
+
 ***
 
 ## Foundation Tasks
