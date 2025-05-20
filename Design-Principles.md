@@ -1,3 +1,14 @@
+## Cosolvent is a B2B system that serves a defined population
+
+Unlike consumer oriented services, Cosolvent must serve most or all of the target population. It cannot simply offer the service and count how many sigh up. It needs to reach out and recruit a critical mass of the target population in order to be the comprehensive solution it is intended to be. 
+
+That means that it has to be:
+1. Very easy for users to onboard and operate
+2. It has to be attractive and inspiring to a very specific population in each potential application
+3. It must be efficient with every participant's time. Time is money.
+
+***
+
 ## An LLM-based system can miss things but still be valuable
 
 If a human tries to perform complex search and evaluation functions, they make lots of mistakes. They may not look widely enough. They may not be meticulous enough. They may not understand and properly value what they read or find. If they have to repeat the exercise, they probably won't do it exactly the same way.
