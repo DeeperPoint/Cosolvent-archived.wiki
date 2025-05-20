@@ -1,4 +1,4 @@
-## Cosolvent is a B2B system that serves a defined population
+## Cosolvent is a B2B system that must reach most of a defined population
 
 Unlike consumer oriented services, Cosolvent must serve most or all of the target population. It cannot simply offer the service and count how many sigh up. It needs to reach out and recruit a critical mass of the target population in order to be the comprehensive solution it is intended to be. 
 
