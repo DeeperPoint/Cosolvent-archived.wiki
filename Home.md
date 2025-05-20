@@ -28,6 +28,8 @@
 
 [[Metadata Self‐discovery|Metadata Self‐discovery]]
 
+[[Meta Design Principles|Meta Design Principles]]
+
 
 
 
