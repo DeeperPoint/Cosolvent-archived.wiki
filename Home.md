@@ -17,6 +17,9 @@
 ***
 
 ## Foundation Tasks
+### Establish Development Platform
+* Select a cloud platform (AWS/GCP/Azure)
+* Configure a Sandbox that all team members can access, with appropriate permissions
 ### Set and Maintain Site Standards
 * Ensure localization is enabled throughou
 * Ensure translation (probably with LLM)
