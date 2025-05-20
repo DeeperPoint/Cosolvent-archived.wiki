@@ -21,8 +21,8 @@ I envisage an LLM-based tool that does summarization, organization, presentation
 
 If we adopt this philosophy, my hypothesis is that we can have a system that runs almost entirely by LLM prompts. That would accomplish two goals:
 
-The underlying Cosolvent system can be made more generic with fewer application-driven hard-coded assumptions.
-As LLMs improve, we can improve Cosolvent's performance simply by swapping out an existing LLM for a newer and better one.
+1. The underlying Cosolvent system can be made more generic with fewer application-driven hard-coded assumptions.
+1. As LLMs improve, we can improve Cosolvent's performance simply by swapping out an existing LLM for a newer and better one. This means that we should design Cosolvent so the system adopter can swap LLMs for various tasks as easily and quickly as possible.
 
 ***
 
