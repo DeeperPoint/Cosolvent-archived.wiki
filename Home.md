@@ -8,9 +8,9 @@
 
 [[User Information Flow Design Concepts|User Information Flow Design Concepts]]
 
-[[Metadata Self‐discovery|Metadata Self‐discovery]]
-
 [[Ingesting Data|Ingesting Data]]
+
+[[Metadata Self‐discovery|Metadata Self‐discovery]]
 
 [[User Profile Approval Process|User Profile Construction and Approval Process]]
 
