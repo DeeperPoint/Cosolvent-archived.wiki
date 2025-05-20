@@ -1,6 +1,14 @@
 # Welcome to the Cosolvent wiki!
-## AI Design Studies
 
+## Initial Design Ideas
+
+[[User Information Flow Design Concepts|User Information Flow Design Concepts]]
+
+[[Metadata Self‐discovery|Metadata Self‐discovery]]
+
+[[Meta Design Principles|Meta Design Principles]]
+
+***
 
 ## Foundation Tasks
 ### Set and Maintain Site Standards
@@ -22,14 +30,6 @@
 ### Project Planning
 * Design and document inital 2 or 3 sprints
 * Every sprint and major task has defined deliverables and test criteria
-### Initial Design Ideas
-
-[[User Information Flow Design Concepts|User Information Flow Design Concepts]]
-
-[[Metadata Self‐discovery|Metadata Self‐discovery]]
-
-[[Meta Design Principles|Meta Design Principles]]
-
 
 
 
