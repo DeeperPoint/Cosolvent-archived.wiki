@@ -2,11 +2,11 @@
 
 ## Initial Design Ideas
 
+[[Design Principles|Design Principles]]
+
 [[User Information Flow Design Concepts|User Information Flow Design Concepts]]
 
 [[Metadata Self‐discovery|Metadata Self‐discovery]]
-
-[[Design Principles|Design Principles]]
 
 ***
 
