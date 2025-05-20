@@ -24,7 +24,7 @@
 * Every sprint and major task has defined deliverables and test criteria
 ### Initial Design Ideas
 
-[[User Information Flow Design|User Information Flow Design]]
+[[User Information Flow Design Concepts|User Information Flow Design]]
 
 [[Metadata Self‐discovery|Metadata Self‐discovery]]
 
