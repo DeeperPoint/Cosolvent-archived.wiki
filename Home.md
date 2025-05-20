@@ -6,7 +6,7 @@
 
 [[Metadata Self‐discovery|Metadata Self‐discovery]]
 
-[[Design Principles|Meta Design Principles]]
+[[Design Principles|Design Principles]]
 
 ***
 
