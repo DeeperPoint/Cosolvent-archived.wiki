@@ -7,6 +7,8 @@ That means that it has to be:
 2. It has to be attractive and inspiring to a very specific population in each potential application
 3. It must be efficient with every participant's time. Time is money.
 
+A lot of the responsibilty for meeting this criteria will fall on whoever decides to use Cosolvent as a platform. However, the Cosolvent design process needs to keep this at the front of its mind. If there are alternative ways of doing things, favor the one that will be most exciting and will be most helpful to the ultimate application developers.
+
 ***
 
 ## An LLM-based system can miss things but still be valuable
