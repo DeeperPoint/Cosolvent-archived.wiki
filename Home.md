@@ -12,7 +12,7 @@
 
 [[Ingesting Data|Ingesting Data]]
 
-[[User Profile Construction Process|User Profile Construction and Approval Process]]
+[[User Profile Approval Process|User Profile Construction and Approval Process]]
 
 ***
 
