@@ -1,8 +1,10 @@
 # Welcome to the Cosolvent wiki!
 
-## Initial Design Ideas
 
-[[Design Principles|Design Principles]]
+
+## [[Design Principles|Design Principles]]
+
+## Initial Design Ideas
 
 [[User Information Flow Design Concepts|User Information Flow Design Concepts]]
 
