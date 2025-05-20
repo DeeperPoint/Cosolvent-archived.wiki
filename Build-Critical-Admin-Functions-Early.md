@@ -2,3 +2,5 @@
 
 
 ### We need a REALLY robust Prompt Library tool
+
+### Cosolvent should allow swapping and testing new LLMs quickly and easily for each LLM function
