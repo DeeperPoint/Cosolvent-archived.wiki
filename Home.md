@@ -8,6 +8,10 @@
 
 [[Metadata Self‐discovery|Metadata Self‐discovery]]
 
+[[Ingesting Data|Ingesting Data]]
+
+[[User Profile Construction Process|User Profile Construction Process]]
+
 ***
 
 ## Foundation Tasks
