@@ -1,6 +1,6 @@
 ## Ingesting Data from Users
 
-Users in many(most) situations that Cosolvent is design to serve will contain many individuals that are computer naive or disinterested. 
+Users in many(most) situations that Cosolvent is designed to serve will contain many individuals that are computer naive or disinterested. 
 
 To make it easy to onboard registerd members and allow them to participate, I see Cosolvent as using a mobile device (aka phone) to handle most of the day-to-day user interaction. 
 
