@@ -24,7 +24,7 @@
 * Every sprint and major task has defined deliverables and test criteria
 ### Initial Design Ideas
 
-[[Initial Design Concepts|Initial Design Concepts]]
+[[General Design Concepts|Initial Design Concepts]]
 
 [[Metadata Self‐discovery|Metadata Self‐discovery]]
 
