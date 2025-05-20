@@ -8,7 +8,14 @@ My first, crude, flow diagram for Cosolvent is shown below. The key steps are as
 * In order to create a valid user profile, a RAG system takes the assets and responds to a standard system profile-builder prompt
 * That produces a new profile with the status "pending"
 * The user can review the draft profile and (accept, edit or reject it).
-** If the user accepts the  
+* If the user accepts the profile, it becomes the user's formal reference profile for use in the gallery and any other use.
+* If the user rejects the profile, it is discarded and the existing profile remains as the reference profile
+* If the user wants to edit the profile, they can do one or both of two things.
+1. They can change the assets in their collection and re-run the profile builder
+1. They can add their own English language instructions that are appended to the standard profile-builder prompt
+
+***
+
 ![](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/wikiGraphics/EndToEndUserDataFlow.png)
 
 ![](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/wikiGraphics/UserVisibilityCases.png)
