@@ -1,4 +1,4 @@
-# Welcome to the Cosolvent wiki!
+# Welcome to the Cosolvent Project Wiki!
 
 
 
