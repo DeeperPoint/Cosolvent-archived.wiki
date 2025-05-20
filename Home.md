@@ -22,6 +22,9 @@
 ### Project Planning
 * Design and document inital 2 or 3 sprints
 * Every sprint and major task has defined deliverables and test criteria
+### Initial Design Ideas
+[Initial Design Ideas](Wiki-Page-Name)
+
 
 
 
