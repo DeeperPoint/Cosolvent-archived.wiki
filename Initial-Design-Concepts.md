@@ -1,3 +1,21 @@
+User data is compbined with other data to create a well-defined set of usable combinations as shown in the diagram below.
+
+* User supplied data is carefully mined and summarized into a profile that the user can approve and/or adjust.
+* That profile is automatically used on its own in public galleries of the users.
+* A unit of analysis can be assembled by combining the validated profile with the rest of the user data that generated it.
+* A system-level process assembles and curates information about the general application(aka industry) context.
+* A unit of analysis can be created by combining the validated profile with the industry context.
+* A unit of analysis can be created by combining all of the user's data with the industry context
+* It is theoretically possible to combine the full user data with the global context of a large LLM like ChatGPT, but that is explicitly NOT supported in this system. It would result it two outcomes.
+1. There would be bigger opportunities for hallucinations
+2. It would be expensive.
+
+
+***
+![](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/wikiGraphics/UserVisibilityCases.png)
+
+***
+
 My first, crude, flow diagram for Cosolvent is shown below. The key steps are as follows:
 * Each user has their own account
 * They can upload assets (docs, images, video, data files) from their web browser or their phone.
@@ -18,4 +36,3 @@ My first, crude, flow diagram for Cosolvent is shown below. The key steps are as
 
 ![](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/wikiGraphics/EndToEndUserDataFlow.png)
 
-![](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/wikiGraphics/UserVisibilityCases.png)
