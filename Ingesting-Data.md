@@ -1,2 +1,10 @@
+## Ingesting Data from Users
 
-[Expo Mobile App Development Tool](https://expo.dev)
+Users in many(most) situations that Cosolvent is design to serve will contain many individuals that are computer naive or disinterested. 
+
+To make it easy to onboard registerd members and allow them to participate, I see Cosolvent as using a mobile device (aka phone) to handle most of the day-to-day user interaction. 
+
+### Mobile App Development
+
+
+David recommends the following service. It has a free plan and it automagically codes (and submits?) to both the Apple Store and Google Play Store simultaneously:  [Expo Mobile App Development Tool](https://expo.dev)
