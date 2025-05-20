@@ -1,4 +1,4 @@
-User data is compbined with other data to create a well-defined set of usable combinations as shown in the diagram below.
+User data is combined with other data to create a well-defined set of usable combinations as shown in the diagram below.
 
 * User supplied data is carefully mined and summarized into a profile that the user can approve and/or adjust.
 * That profile is automatically used on its own in public galleries of the users.
