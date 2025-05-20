@@ -27,3 +27,5 @@ Another design idea considers the possibility that we can use an LLM to mine the
 
 ### Policy driven Asset Storage
 
+In many applications I can imagine, users will be concerned that their personal data not be visible to other users and that it not be commingled and confused with information about other users. The simplest starting point for this is to place all assets for a given user into a one folder and tie that to the user's ID metadata. I suppose the same thing could be done functionally with tagging, but the potential for errors from misapplication of tags scares me.
+
