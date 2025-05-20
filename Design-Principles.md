@@ -45,6 +45,7 @@ As the system gains maturity, I hope that some LLM prompts may offer users a way
 e.g.
 
 "Don't show or mention my family or my dog if they appear in photos"
+
 "Emphasize the modern new farming equipment that I am using"
 
 etc.
