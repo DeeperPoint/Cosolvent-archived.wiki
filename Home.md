@@ -16,6 +16,7 @@
 
 [[Build Critical Admin Functions Early|Build Critical Admin Functions Early]]
 
+[[Support for Rich Questions|Support for Rich Questions]]
 
 ***
 
