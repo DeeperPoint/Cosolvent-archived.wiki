@@ -15,6 +15,18 @@ User data is combined with other data to create a well-defined set of usable com
 ![](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/wikiGraphics/UserVisibilityCases.png)
 
 ***
+Grain Beta Application Site
+
+The grain market site will have four general flows of documents and information. All of these will converge at a level where the application site owner can build the query and information operations that it needs. Those operations will have (subject to system rules) access to the various pre-staged information collections that are the end-point of the four ingestion flows. 
+
+In other systems, Cosolvent might be configured with 1 to n user information flows and 1 to m industry context collections. It would be up to the application site owner to decide how to use engineered prompts to ask the right questions to the right set of top level asset collections.
+
+***
+
+![](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/wikiGraphics/OverallSystemFlow.png)
+
+***
+
 
 My first, crude, flow diagram for Cosolvent is shown below. The key steps are as follows:
 * Each user has their own account
