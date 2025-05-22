@@ -1,0 +1,1 @@
+![Mockup of a Rich Answer](https://github.com/uzumeri/Cosolvent/blob/main/wikiAssets/GeminiWebPages/MockupSmartSearchResult.html)
